@@ -337,7 +337,7 @@ ruamel-yaml-clib==0.2.12
     # via ruamel-yaml
 selenium==4.35.0
     # via diffenator2
-sh==2.2.2
+sh==2.2.4
     # via -r requirements.in
 shaperglot==1.1.0
     # via fontbakery
